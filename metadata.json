@@ -1,0 +1,6 @@
+{
+  "name": "FEVIQO Landing Page",
+  "description": "A premium video editing and content strategy agency landing page for FEVIQO, targeting high-end US brands and agency owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
